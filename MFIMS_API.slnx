@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Data/Data.csproj" />
+  <Project Path="MFIMS_API/MFIMS_API.csproj" />
+</Solution>
